@@ -3,10 +3,7 @@ name: Pull Request CI
 # Runs on every PR targeting develop or main.
 # Fails the PR if tests or checkstyle do not pass.
 on:
-  pull_request:
-    branches:
-      - develop
-      - main
+  workflow_call:
 
 jobs:
   build-and-verify:
