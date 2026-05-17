@@ -542,4 +542,4 @@ A task or ticket is considered complete only when **all** of the following are t
 
 *This document is a living standard — propose changes via a PR with the `docs` label.*
 
-*Last updated: 2025 · eDomacin Team*
+*Last updated: 2026 · eDomacin Team*
